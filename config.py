@@ -10,7 +10,7 @@ from pathlib import Path
 # ─────────────────────────────────────────────
 #  BOT CREDENTIALS
 # ─────────────────────────────────────────────
-BOT_TOKEN: str = os.getenv("BOT_TOKEN","8169051438:AAEDYL8fsgUp0FiG0AJyPiMBMJErbQg3sAM")
+BOT_TOKEN: str = os.getenv("BOT_TOKEN","")
 
 if not BOT_TOKEN:
     raise EnvironmentError(
